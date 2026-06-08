@@ -1,0 +1,174 @@
+@charset "utf-8";
+/* CSS Document */
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+}
+
+nav{
+    background: #586E26;
+    padding: 18px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    color: gold;
+}
+
+
+header{
+    text-align: center;
+    background-position: right;
+    padding: 40px;
+    background-image: url(images/fondo.jpg);
+    position: relative;
+    overflow: hidden;
+}
+
+header::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(images/fondo.jpg);
+    background-position: center;
+    background-size: cover;
+    opacity: 0.5;
+    z-index: -1;
+}
+
+header h1,
+header h2{
+    color: #586E26;
+}
+
+h1{
+    font-size: 55px;
+}
+
+h2{
+    color: black;
+    font-size: 30px;
+}
+
+
+.contenedor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+
+.texto{
+    width: 55%;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border: 3px solid #586E26;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.texto h3{
+    color: black;
+    font-size: 32px;
+}
+
+.texto p{
+    text-align: justify;
+    color: #333;
+    line-height: 1.9;
+    font-size: 18px;
+}
+
+
+button{
+    background: #ce1126;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 15px;
+}
+
+button:hover{
+    background: #a50d20;
+}
+
+
+#extraInfo{
+    margin-top: 30px;
+    text-align: center;
+}
+
+#extraInfo p{
+    margin-bottom: 20px;
+}
+
+
+#extraInfo img{
+    width: 100%;
+    max-width: 700px;
+    border-radius: 15px;
+    border: 4px solid #FF9800;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    margin-top: 15px;
+}
+
+
+.extra{
+    background: white;
+    margin: 40px;
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 10px solid #586E26;
+}
+
+.extra h2{
+    color: #111;
+    font-size: 35px;
+}
+
+.extra p{
+    font-size: 18px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+
+footer{
+    background: #586E26;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
